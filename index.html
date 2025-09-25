@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <header class="header-content w-[100%] pt-[25px] pb-[25px] shadow-[0px_2px_2px_rgb(0,0,0,0.2)]" >
+
+        <h1 class="text-[30px] font-bold text-center" >Countdown Timer</h1>
+
+    </header>
+
+    <main class="main-content pt-[30px] flex flex-col gap-y-4 items-center justify-center" >
+
+        <section class="flex gap-x-3 justify-center items-center" >
+
+            <input type="text" class="input minutes w-[35px] pl-[4px] text-[45px] outline-none border border-black focus:bg-[rgb(5,110,247)] focus:text-white focus:border-[2px] disabled:bg-[rgb(235,238,243)] disabled:text-[#363636] disabled:border-none" value="0" />
+            <input type="text" class="input minutes w-[35px] pl-[4px] text-[45px] outline-none border border-black focus:bg-[rgb(5,110,247)] focus:text-white focus:border-[2px] disabled:bg-[rgb(235,238,243)] disabled:text-[#363636] disabled:border-none" value="0" />
+            <span class="text-[50px]" >:</span>
+            <input type="text" class="input seconds w-[35px] pl-[4px] text-[45px] outline-none border border-black focus:bg-[rgb(5,110,247)] focus:text-white focus:border-[2px] disabled:bg-[rgb(235,238,243)] disabled:text-[#363636] disabled:border-none" value="0" />
+            <input type="text" class="input seconds w-[35px] pl-[4px] text-[45px] outline-none border border-black focus:bg-[rgb(5,110,247)] focus:text-white focus:border-[2px] disabled:bg-[rgb(235,238,243)] disabled:text-[#363636] disabled:border-none" value="0" />
+
+        </section>
+
+        <section class="flex justify-center items-center gap-x-2">
+
+            <button type="button" id="start-btn" class="border-none bg-[rgb(5,110,247)] text-white text-[18px] pt-[10px] pb-[10px] pl-[20px] pr-[20px] rounded-[5px] cursor-pointer hover:bg-[rgb(9,86,186)] disabled:opacity-[0.5] disabled:cursor-not-allowed" >
+                Start
+            </button>
+
+            <button type="button" id="stop-btn" class="border-none bg-[rgb(5,110,247)] text-white text-[18px] pt-[10px] pb-[10px] pl-[20px] pr-[20px] rounded-[5px] cursor-pointer hover:bg-[rgb(9,86,186)] disabled:opacity-[0.5] disabled:cursor-not-allowed" disabled >
+                Stop
+            </button>
+
+            <button type="button" id="reset-btn" class="border-none bg-[rgb(5,110,247)] text-white text-[18px] pt-[10px] pb-[10px] pl-[20px] pr-[20px] rounded-[5px] cursor-pointer hover:bg-[rgb(9,86,186)] disabled:opacity-[0.5] disabled:cursor-not-allowed" >
+                Reset
+            </button>
+
+        </section>
+
+        <p class="font-[500]" >
+            Please enter a valid time in <strong>MM:SS</strong>
+        </p>
+
+    </main>
+    
+    <script type="module" src="./index.js" ></script>
+</body>
+</html>
